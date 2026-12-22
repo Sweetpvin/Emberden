@@ -1,0 +1,62 @@
+{
+  "name": "emberden",
+  "productName": "Emberden",
+  "version": "0.1.0",
+  "description": "Crea tu servidor de Minecraft sin saber de servidores",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "./iniciar.sh",
+    "instaladores": "./crear-instaladores.sh"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "desktopName": "emberden.desktop",
+  "build": {
+    "appId": "app.emberden",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "interfaz/index.html",
+      "interfaz/estilo.css",
+      "interfaz/compilado/**"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "icono"
+    },
+    "electronLanguages": [
+      "es",
+      "en-US"
+    ],
+    "publish": null,
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "icon": "icono/icono.png",
+      "category": "Game",
+      "artifactName": "Emberden-Linux.${ext}",
+      "syncDesktopName": true
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "icono/icono.png"
+    },
+    "portable": {
+      "artifactName": "Emberden-Windows.${ext}",
+      "unpackDirName": "Emberden"
+    },
+    "toolsets": {
+      "appimage": "1.0.3"
+    }
+  }
+}

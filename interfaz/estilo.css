@@ -1,0 +1,108 @@
+/* Colores: cámbialos aquí y cambia toda la aplicación. */
+:root {
+  --fondo: #f6f3f2;
+  --caja: #ffffff;
+  --texto: #2b2220;
+  --suave: #6b5d59;
+  --borde: #d8cdc9;
+  --principal: #b8430f;
+  --principal-oscuro: #953408;
+  --rojo: #9c1c2e;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font: 16px/1.5 system-ui, 'Segoe UI', sans-serif;
+}
+
+
+main { max-width: 640px; margin: 0 auto; padding: 32px 24px 48px; }
+h1 { margin: 0; font-size: 28px; line-height: 1.2; overflow-wrap: anywhere; }
+h2 { margin: 32px 0 8px; font-size: 18px; }
+.intro { margin: 8px 0 24px; color: var(--suave); }
+.nota, small { color: var(--suave); font-size: 14px; font-weight: 400; }
+.nota { margin: 8px 0; }
+
+.error {
+  margin: 0 0 24px;
+  padding: 12px 16px;
+  background: #f9e6e8;
+  color: var(--rojo);
+  border-radius: 6px;
+}
+
+/* Botones y campos */
+button, input, select { font: inherit; color: inherit; }
+button {
+  padding: 8px 14px;
+  background: var(--caja);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--suave); }
+button:disabled { opacity: .55; cursor: default; }
+.principal { padding: 12px 24px; background: var(--principal); border-color: var(--principal); color: #fff; font-weight: 600; }
+.principal:hover:enabled { background: var(--principal-oscuro); }
+.principal.apagar { background: var(--caja); border-color: var(--rojo); color: var(--rojo); }
+.enlace { padding: 0; border: 0; background: none; color: var(--principal); text-decoration: underline; }
+:focus-visible { outline: 3px solid #f0a06f; outline-offset: 2px; }
+
+form { display: grid; gap: 20px; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend, .campo { font-weight: 600; }
+.campo { display: grid; gap: 6px; align-content: start; }
+.campo input, .campo select, .invitar input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  background: var(--caja);
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  font-weight: 400;
+}
+.fila, .opciones { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.opciones { margin-top: 6px; }
+.opciones label { display: grid; padding: 12px 16px; background: var(--caja); border: 2px solid var(--borde); border-radius: 6px; cursor: pointer; }
+.opciones label:has(:checked) { border-color: var(--principal); }
+.opciones label:has(:disabled) { background: none; color: var(--suave); cursor: default; }
+.opciones label:has(:focus-visible) { outline: 3px solid #f0a06f; outline-offset: 2px; }
+.opciones input { position: absolute; opacity: 0; }
+.casilla { display: flex; gap: 10px; align-items: center; }
+.casilla input { width: 20px; height: 20px; accent-color: var(--principal); }
+progress { width: 100%; height: 16px; accent-color: var(--principal); }
+
+/* Panel */
+.cabecera { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; }
+.cabecera > div { flex: 1 1 240px; }
+.situacion { margin: 6px 0 0; color: var(--suave); }
+.situacion::before { content: ''; display: inline-block; width: 10px; height: 10px; margin-right: 8px; background: #a3958f; }
+.situacion.encendido::before { background: #4fa635; }
+.situacion.espera::before { background: #d39a1e; }
+
+.direcciones { margin: 12px 0 0; }
+.direcciones > div { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: center; min-height: 60px; padding: 8px 0; border-bottom: 1px solid var(--borde); }
+.direcciones .ayuda { flex-basis: 100%; color: var(--suave); font-size: 14px; overflow-wrap: anywhere; }
+.ayuda ol { flex-basis: 100%; margin: 0; padding-left: 20px; }
+.direcciones .ayuda.mal { color: var(--rojo); }
+.direcciones dd { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0; }
+code { font: 600 15px ui-monospace, Consolas, monospace; overflow-wrap: anywhere; user-select: all; }
+
+.invitados { list-style: none; margin: 0 0 12px; padding: 0; }
+.invitados li { display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid var(--borde); }
+.invitados small { margin-left: 8px; color: var(--principal); }
+.invitar { display: flex; gap: 8px; }
+
+div.apagado { margin-top: 32px; }
+details { margin-top: 40px; }
+summary { cursor: pointer; color: var(--suave); }
+.botones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+#registro { height: 240px; margin: 0; padding: 12px; overflow: auto; background: #2b2220; color: #eaddd7; border-radius: 6px; font: 12px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.aviso { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: 90%; margin: 0; padding: 10px 18px; background: var(--texto); color: #fff; border-radius: 6px; }

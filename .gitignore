@@ -1,0 +1,4 @@
+node_modules/
+.herramientas/
+dist/
+interfaz/compilado/
