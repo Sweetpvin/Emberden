@@ -75,6 +75,10 @@ La [guía del código](LEEME.md) explica para qué sirve cada archivo y cómo ha
 - [ ] Servidores Bedrock
 - [ ] Java y Bedrock en el mismo mundo
 
+## Licencia
+
+Emberden es open source con licencia [MIT](LICENSE): puedes usarlo, modificarlo y compartirlo si conservas la autoría.
+
 ---
 
 Proyecto no oficial, sin relación con Mojang ni Microsoft. Usa [Paper](https://papermc.io), [Eclipse Temurin](https://adoptium.net) y [playit.gg](https://playit.gg).
