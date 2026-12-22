@@ -77,7 +77,11 @@ La [guía del código](LEEME.md) explica para qué sirve cada archivo y cómo ha
 
 ## Licencia
 
-Emberden es open source con licencia [MIT](LICENSE): puedes usarlo, modificarlo y compartirlo si conservas la autoría.
+Copyright (C) 2026 Sweetpvin
+
+Emberden es software libre con licencia [GPL v3](LICENSE). Puedes usarlo, modificarlo y compartirlo.
+Si distribuyes una versión modificada, debes compartir también su código con la misma licencia.
+Se ofrece sin ninguna garantía.
 
 ---
 
