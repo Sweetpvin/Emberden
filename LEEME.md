@@ -1,10 +1,11 @@
-# Emberden
+# Guía del código de Emberden
 
-Crea y maneja un servidor de Minecraft sin saber de servidores.
+Para descargar la app, mira el [README](README.md). Aquí se explica cómo funciona por dentro.
 
 ## Abrir la app
 
-En Linux: `./iniciar.sh`
+La primera vez, instala lo necesario con `npm install` y `npx electron --version`.
+Después, en Linux: `./iniciar.sh`
 
 Después de cambiar el código, cierra la app y ábrela otra vez con `./iniciar.sh`.
 La interfaz usa React y ese archivo la compila solo. Si hay un error al escribir el código,
@@ -100,4 +101,3 @@ y pon en su lugar las de `copias/<fecha>/`.
 
 - [ ] Bedrock
 - [ ] Java y Bedrock juntos (Geyser + Floodgate)
-- [ ] Probar el programa en un Windows real
